@@ -1,0 +1,2 @@
+scrapy>=2.11.0
+scrapy-zyte-api[provider]>=0.20.0
